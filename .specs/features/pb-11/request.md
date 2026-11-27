@@ -1,0 +1,1 @@
+[$tlc-spec-lean](C:\Users\skz0u\\.codex\skills\tlc-spec-lean\SKILL.md) LEIA O ARQUIVO BACKLOG.md e planeje a implementação do PB-02 ate o PB-22, crie pastas separadas para cada um deles, com plan e request

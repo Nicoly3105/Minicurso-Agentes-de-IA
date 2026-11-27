@@ -1,0 +1,3 @@
+interface:
+  display_name: "Product Backlog"
+  short_description: "Transform PRDs into prioritized product backlogs"
